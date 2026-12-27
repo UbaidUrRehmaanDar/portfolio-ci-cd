@@ -1,4 +1,4 @@
-﻿name: Portfolio CI and Pages Deployment
+name: Portfolio CI and Pages Deployment
 
 on:
   push:
