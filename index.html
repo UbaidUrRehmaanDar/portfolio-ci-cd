@@ -1,0 +1,165 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ubaid Ur Rehmaan Dar — BS IT Student Portfolio</title>
+  <meta name="description" content="Portfolio of Ubaid Ur Rehmaan Dar, BS Information Technology student at Riphah International University. Skills in web development, Git and GitHub Actions, Docker and Kubernetes.">
+  <meta name="author" content="Ubaid Ur Rehmaan Dar">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="icon" type="image/svg+xml" href="./images/favicon.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark" aria-hidden="true">U</span>
+        <span class="brand-text">Ubaid Ur Rehmaan Dar</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">BS Information Technology · Riphah International University</p>
+          <h1>Hi, I'm Ubaid Ur Rehmaan Dar</h1>
+          <p class="lead">
+            A BS Information Technology student who enjoys building web applications and learning
+            DevOps: Git and GitHub Actions pipelines, Docker containers and Kubernetes.
+          </p>
+          <p class="release-note" id="release-note">Portfolio release one — deployed through GitHub Actions.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">See my projects</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <figure class="hero-card">
+          <img src="./images/profile.svg" width="240" height="240" alt="Illustrated avatar of Ubaid Ur Rehmaan Dar">
+          <figcaption>
+            <strong>Ubaid Ur Rehmaan Dar</strong>
+            <span>BS Information Technology · Semester 6</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <h2 class="section-title">About</h2>
+        <div class="two-col">
+          <p>
+            I am studying Information Technology at Riphah International University. My coursework
+            covers web development, databases, software engineering and DevOps. I like the part of
+            software engineering where code is delivered reliably: version control, automated tests,
+            containers and deployment pipelines.
+          </p>
+          <p>
+            This page is my own portfolio website. It is written in plain HTML, CSS and JavaScript,
+            built with Vite and published automatically to GitHub Pages by a GitHub Actions workflow
+            every time a commit lands on <code>main</code>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="wrap">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-sub">Tools and technologies I use in my university labs and projects.</p>
+        <ul class="skill-grid">
+          <li class="skill-card"><h3>Web</h3><p>HTML, CSS, JavaScript (ES modules), responsive layout and accessibility.</p></li>
+          <li class="skill-card"><h3>Version control</h3><p>Git, GitHub, branches, pull requests and code review.</p></li>
+          <li class="skill-card"><h3>CI/CD</h3><p>GitHub Actions workflows, jobs, artifacts and GitHub Pages deployments.</p></li>
+          <li class="skill-card"><h3>Containers</h3><p>Docker, Dockerfiles, multi-container applications with Docker Compose.</p></li>
+          <li class="skill-card"><h3>Kubernetes</h3><p>Deployments, services, scaling, self-healing and persistent storage on Minikube.</p></li>
+          <li class="skill-card"><h3>Programming</h3><p>Python and JavaScript for scripts, tests and small web applications.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">
+          The cards below are <strong>clearly labelled course/lab demo projects</strong> — they are the
+          exercises I built while learning DevOps, not commercial products.
+        </p>
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="badge">Lab demo</p>
+            <h3>Portfolio CI/CD Pipeline</h3>
+            <p>
+              This website: a Vite build with syntax checks, smoke tests and a two-job GitHub Actions
+              workflow that publishes the production build to GitHub Pages.
+            </p>
+            <ul class="tags"><li>Vite</li><li>GitHub Actions</li><li>GitHub Pages</li></ul>
+          </article>
+          <article class="project-card">
+            <p class="badge">Lab demo</p>
+            <h3>Docker Multi-Container App</h3>
+            <p>
+              A Node.js visitor-counter web app running with Redis and PostgreSQL, wired together
+              with Docker Compose, a custom Dockerfile and a named volume for data persistence.
+            </p>
+            <ul class="tags"><li>Docker</li><li>Docker Compose</li><li>Redis</li></ul>
+          </article>
+          <article class="project-card">
+            <p class="badge">Lab demo</p>
+            <h3>Kubernetes Self-Healing Lab</h3>
+            <p>
+              Deployments, services, scaling up and down, rolling updates and a PersistentVolume +
+              PersistentVolumeClaim that keeps database records alive across pod restarts.
+            </p>
+            <ul class="tags"><li>Kubernetes</li><li>kubectl</li><li>Minikube</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="wrap">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-sub">
+          The fastest way to reach me is e-mail. The buttons below open your own mail app
+          (<code>mailto:</code>) — this static site does not send messages by itself.
+        </p>
+        <div class="contact-grid">
+          <a class="contact-card" href="mailto:ubaidurrehmaan2004@gmail.com">
+            <span class="contact-label">E-mail</span>
+            <span class="contact-value">ubaidurrehmaan2004@gmail.com</span>
+          </a>
+          <a class="contact-card" href="https://github.com/UbaidUrRehmaanDar" rel="noopener noreferrer" target="_blank">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/UbaidUrRehmaanDar</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Ubaid Ur Rehmaan Dar. Built with Vite, deployed by GitHub Actions.</p>
+      <p><a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+</body>
+</html>
