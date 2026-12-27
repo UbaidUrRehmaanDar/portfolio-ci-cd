@@ -62,9 +62,14 @@ See [AI-USAGE.md](AI-USAGE.md).
 
 | Evidence | Reference |
 |---|---|
-| First successful main deployment run | _filled in after the first deployment_ |
-| Visible update deployed automatically | _filled in later_ |
-| Failed pull-request run | _filled in later_ |
-| Repaired pull-request run | _filled in later_ |
-| Successful feature PR + main deployment | _filled in later_ |
-| Rollback (revert) | _filled in later_ |
+| First successful main deployment run | [run 52072683160](https://github.com/UbaidUrRehmaanDar/portfolio-ci-cd/actions/runs/52072683160) — "Add portfolio CI and GitHub Pages deployment" pushed to `main` |
+| Visible update deployed automatically | [run 52073122991](https://github.com/UbaidUrRehmaanDar/portfolio-ci-cd/actions/runs/52073122991) — "Update portfolio introduction to demonstrate CD" |
+| Failed pull-request run | [run 52073392138](https://github.com/UbaidUrRehmaanDar/portfolio-ci-cd/actions/runs/52073392138) — PR #1, `Build and verify portfolio` failed with `AssertionError: Missing section: projects`; the deploy job was skipped |
+| Repaired pull-request run | [run 52073773511](https://github.com/UbaidUrRehmaanDar/portfolio-ci-cd/actions/runs/52073773511) — PR #1 after restoring `id="projects"`, tests 3/3; deploy still skipped on the pull request |
+| Encoding fix on main | [run 52075022946](https://github.com/UbaidUrRehmaanDar/portfolio-ci-cd/actions/runs/52075022946) — "Fix character encoding in page text" |
+| Successful feature PR + main deployment | [run 52074405483](https://github.com/UbaidUrRehmaanDar/portfolio-ci-cd/actions/runs/52074405483) (PR #2) and [run 52074581701](https://github.com/UbaidUrRehmaanDar/portfolio-ci-cd/actions/runs/52074581701) (merge to `main`, deployed) |
+| Rollback (revert) | [run 52075361538](https://github.com/UbaidUrRehmaanDar/portfolio-ci-cd/actions/runs/52075361538) — `git revert 2a78df3`, site back to "Portfolio release one" |
+| Final assessed content update | [run 52076527846](https://github.com/UbaidUrRehmaanDar/portfolio-ci-cd/actions/runs/52076527846) (PR #3) and [run 52076648871](https://github.com/UbaidUrRehmaanDar/portfolio-ci-cd/actions/runs/52076648871) (merge to `main`, deployed "Portfolio release three") |
+
+The full step-by-step write-up with screenshots is kept with the course submission, in
+`Lab2/Lab2_Report.md` (next to this repository folder, so it is not published with the site).
